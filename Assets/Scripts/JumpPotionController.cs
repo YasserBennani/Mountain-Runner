@@ -41,7 +41,7 @@ public class JumpPotionController : MonoBehaviour
         runnerController.isBoosted = true;
         runnerController.jumpForce *= 1.15f;
         runnerController.runSpeed *= 1.15f;
-        yield return new WaitForSeconds(runnerController.jumpPotionDuration);
+        yield return new WaitForSeconds(jumpPotionDuration);
         runnerController.isBoosted = false;
         runnerController.jumpForce = defaultPlayerJump;
         runnerController.runSpeed = defaultPlayerSpeed;
